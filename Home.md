@@ -1,1 +1,3 @@
-Welcome to the 2016fallcp_hw wiki!
+分佈式版本控制系統(DVCS):Git
+
+→可以在同一個項目中，分別和不同工作小組的人相互協作
